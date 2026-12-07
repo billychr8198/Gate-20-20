@@ -1,0 +1,9 @@
+{
+  "name": "Gate 20/20 · Eye Health Departures",
+  "short_name": "Gate 20/20",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0A0D33",
+  "theme_color": "#0A0D33",
+  "icons": [{ "src": "assets/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}
