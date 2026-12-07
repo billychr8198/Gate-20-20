@@ -12,10 +12,11 @@
  *  (data stays in this browser).
  */
 window.G2_FIREBASE_CONFIG = {
-  apiKey: "",
-  authDomain: "",
-  projectId: "",
-  storageBucket: "",
-  messagingSenderId: "",
-  appId: ""
+  apiKey: "AIzaSyArUoE_6PtsQ2txo48Ll39HssrhKDClBo0",
+  authDomain: "gate-2020-fdf4c.firebaseapp.com",
+  projectId: "gate-2020-fdf4c",
+  storageBucket: "gate-2020-fdf4c.firebasestorage.app",
+  messagingSenderId: "610070931229",
+  appId: "1:610070931229:web:ac91b76baf82d7c6b9e3f4",
+  measurementId: "G-RQTPF5GR0P"
 };
